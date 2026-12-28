@@ -95,7 +95,7 @@ File: `validation.csv`
 - Original CSV datasets (`01_Original_Data/practice-data.csv`, `01_Original_Data/data-dictionary.csv`)
 - Verilog RTL source (`03_Verilog_Design/digital_controller.v`)
 - Verilog testbench (`03_Verilog_Design/tb_digital_controller.v`)
-- Validation results CSV (`validation.csv`)
+- Validation results CSV (`04_Validation/validation.csv`)
 - Saved simulation log (`04_Validation/sim_output.txt`)
 - VS Code terminal simulation screenshot (`05_Evidence/Task2_Evidence`)
 - Project documentation (`README.md`)
