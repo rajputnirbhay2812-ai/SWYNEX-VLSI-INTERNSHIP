@@ -79,7 +79,7 @@ Three required validation cases were recorded in `validation-template.csv` using
 
 All three validation cases passed.
 
-File: `validation-template.csv`
+File: `validation.csv`
 
 ## 6. Assumptions and Limitations
 
@@ -92,14 +92,14 @@ File: `validation-template.csv`
 
 ## 7. Deliverables
 
-- Original CSV datasets (`practice-data.csv`, `data-dictionary.csv`)
+- Original CSV datasets (`01_Original_Data/practice-data.csv`, `01_Original_Data/data-dictionary.csv`)
 - Verilog RTL source (`03_Verilog_Design/digital_controller.v`)
 - Verilog testbench (`03_Verilog_Design/tb_digital_controller.v`)
-- Validation results CSV (`validation-template.csv`)
-- Saved simulation log (`03_Verilog_Design/sim_output.txt`)
-- VS Code terminal simulation screenshot
+- Validation results CSV (`validation.csv`)
+- Saved simulation log (`04_Validation/sim_output.txt`)
+- VS Code terminal simulation screenshot (`05_Evidence/Task2_Evidence`)
 - Project documentation (`README.md`)
 
 ## 8. Conclusion
 
-The digital controller was implemented using Verilog HDL and functionally verified locally in Visual Studio Code using Icarus Verilog (`iverilog` / `vvp`). All three validation cases—normal input, missing/unknown input, and constraint violation (active reset)—produced the expected output and were recorded with evidence in `sim_output.txt` and `validation-template.csv`.
+The digital controller was implemented using Verilog HDL and functionally verified locally in Visual Studio Code using Icarus Verilog (`iverilog` / `vvp`). All three validation cases—normal input, missing/unknown input, and constraint violation (active reset)—produced the expected output and were recorded with evidence in `sim_output.txt` and `validation.csv`.
