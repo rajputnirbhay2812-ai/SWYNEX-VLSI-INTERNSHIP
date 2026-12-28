@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,PASS,"Case 1 (rst=0, en=1, a=1, b=1 -> output_y=1) in sim_output.txt and terminal screenshot"
+T02,Missing or empty input,x,x,PASS,"Case 2 (rst=0, en=1, a=x, b=1 -> output_y=x) in sim_output.txt and terminal screenshot"
+T03,Constraint violation,0,0,PASS,"Case 3 (rst=1, en=1, a=1, b=1 -> output_y=0) in sim_output.txt and terminal screenshot"
